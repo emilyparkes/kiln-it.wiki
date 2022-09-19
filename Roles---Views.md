@@ -7,5 +7,5 @@
   | Creation Log | Admin | View list of clay creations and their current status |
   | Add/Edit Creation | Admin | Create new or edit an existing entry |
 
-* - all users
-admin - Admin only
+'*' - all users  
+'admin' - Admin only
