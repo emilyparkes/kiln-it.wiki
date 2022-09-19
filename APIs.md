@@ -1,4 +1,4 @@
-| Endpoint | 
+| Endpoints | 
 | --- | 
 | /api/v1/creations |
 | /api/v1/statuses |
@@ -82,7 +82,7 @@ Response:
 				"glaze": "White"
 			}
 		]
-	},...]
+	},
+...
+]
 ```
-| Post | /api/auth/register | Register a User | The Users JWT Token |
-| TBC |
