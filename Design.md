@@ -1,4 +1,3 @@
-# Current App Design 
 🎨[Figma](https://www.figma.com/file/09q8SUt5gSTAfpNtiGyUOEGt/Kiln-it?node-id=0%3A1)
 
 ## Colours
