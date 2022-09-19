@@ -1,4 +1,4 @@
 Table of Contents
 
 - [home](https://github.com/emilyparkes/kiln-it/wiki)
-- [design]()
+- [design](https://github.com/emilyparkes/kiln-it/wiki/Design)
