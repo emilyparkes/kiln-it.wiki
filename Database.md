@@ -1,8 +1,9 @@
 [ERD](https://dbdiagram.io/d/606395deecb54e10c33e0510)
 
 ### GET http://localhost:3000/api/v1/creations
-Expected Response:
-`[
+Expected Response:  
+```
+[
 	{
 		"id": 1,
 		"clayId": 1,
@@ -40,4 +41,5 @@ Expected Response:
 				"glaze": "Peach"
 			}
 		]
-	}, ...`
+	}, ...
+```
