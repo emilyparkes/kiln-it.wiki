@@ -1,5 +1,3 @@
-API Routes
-
 ## Creations
 
 ### GET `/api/v1/creations`
