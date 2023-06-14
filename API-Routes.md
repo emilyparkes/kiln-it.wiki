@@ -4,7 +4,7 @@
 * [GET `/api/v1/creations/2`](#get-apiv1creations2)
 * [POST `/api/v1/creations/new-creation`](#post-apiv1creationsnew-creation)
 * [PATCH `/api/v1/creations/update-creation/2`](#patch-apiv1creationsupdate-creation2)
-* [DELETE `/api/v1/creations/9`](#delete-apiv1creations9`)
+* [DELETE `/api/v1/creations/9`](#delete-apiv1creations9)
 
 
 ### GET `/api/v1/creations`
