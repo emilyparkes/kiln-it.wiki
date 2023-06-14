@@ -1,7 +1,7 @@
 ## Creations
 
-* [GET `/api/v1/creations`](#GET-`/api/v1/creations`)
-* [GET `/api/v1/creations/:id`](#GET-`/api/v1/creations/:id`)
+* [GET `/api/v1/creations`](#get-apiv1creations)
+* [GET `/api/v1/creations/:id`](#get-apiv1creations:id)
 * [POST `/api/v1/creations/new-creation`](#POST-`/api/v1/creations/new-creation`)
 * [PATCH `/api/v1/creations/update-creation/:id`](#PATCH-`/api/v1/creations/update-creation/:id`)
 * [DELETE `/api/v1/creations/:id`](#DELETE-`/api/v1/creations/:id`)
