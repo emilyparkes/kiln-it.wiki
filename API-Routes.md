@@ -1,5 +1,12 @@
 ## Creations
 
+* [GET `/api/v1/creations`](#GET-`/api/v1/creations`)
+* [GET `/api/v1/creations/:id`](#GET-`/api/v1/creations/:id`)
+* [POST `/api/v1/creations/new-creation`](#POST-`/api/v1/creations/new-creation`)
+* [PATCH `/api/v1/creations/update-creation/:id`](#PATCH-`/api/v1/creations/update-creation/:id`)
+* [DELETE `/api/v1/creations/:id`](#DELETE-`/api/v1/creations/:id`)
+
+
 ### GET `/api/v1/creations`
 returns
 ```
@@ -163,4 +170,74 @@ returns
 		}
 	]
 }
+```
+
+### PATCH `/api/v1/creations/update-creation/2`
+sends
+```
+{
+	"id": 12,
+	"clayId": 1,
+	"clay": "White",
+	"shapeId": 1,
+	"shape": "Coffee Cup",
+	"statusId": 1,
+	"status": "Wet",
+	"weightLeatherHard": null,
+	"weightBoneDry": null,
+	"weightBisqueFired": null,
+	"weightGlazed": null,
+	"weightComplete": null,
+	"dateCreated": null,
+	"dateComplete": null,
+	"description": null,
+	"note": "hi",
+	"name": "Emily Test 1",
+	"imgLeatherHard": null,
+	"imgBisqueFired": null,
+	"imgGlazed": null,
+	"imgComplete": null,
+	"imgGallery": null,
+	"glazes": [
+		{
+			"id": 1,
+			"glaze": "Clear"
+		}
+	]
+}
+
+```
+returns
+```
+{
+	"id": 12,
+	"clayId": 1,
+	"clay": "White",
+	"shapeId": 1,
+	"shape": "Coffee Cup",
+	"statusId": 1,
+	"status": "Wet",
+	"weightLeatherHard": null,
+	"weightBoneDry": null,
+	"weightBisqueFired": null,
+	"weightGlazed": null,
+	"weightComplete": null,
+	"dateCreated": null,
+	"dateComplete": null,
+	"description": null,
+	"note": "hi",
+	"name": "Emily Test 1",
+	"imgLeatherHard": null,
+	"imgBisqueFired": null,
+	"imgGlazed": null,
+	"imgComplete": null,
+	"imgGallery": null,
+	"glazes": [
+		{
+			"id": 1,
+			"glaze": "Clear"
+		}
+	]
+}
+
 ```
