@@ -2,8 +2,8 @@
 
 * [GET `/api/v1/creations`](#get-apiv1creations)
 * [GET `/api/v1/creations/2`](#get-apiv1creations2)
-* [POST `/api/v1/creations/new-creation`](#post-apiv1creationsnewcreation)
-* [PATCH `/api/v1/creations/update-creation/2`](#patch-apiv1creationsupdatecreation2)
+* [POST `/api/v1/creations/new-creation`](#post-apiv1creationsnew-creation)
+* [PATCH `/api/v1/creations/update-creation/2`](#patch-apiv1creationsupdate-creation2)
 * [DELETE `/api/v1/creations/9`](#delete-apiv1creations9`)
 
 
@@ -240,4 +240,12 @@ returns
 	]
 }
 
+```
+
+### DELETE /api/v1/creations/9
+returns
+```
+{
+  deleted: `${deleted} item(s) have been deleted successfully`,
+}
 ```
