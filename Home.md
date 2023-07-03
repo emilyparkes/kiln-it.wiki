@@ -17,3 +17,11 @@ Welcome to the kiln-it wiki! 🌈
 ![Brave](https://img.shields.io/badge/Brave-FF1B2D?style=for-the-badge&logo=Brave&logoColor=white)
 ![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
 ![UnSplash](https://img.shields.io/badge/Unsplash-000000?style=for-the-badge&logo=Unsplash&logoColor=white)
+
+### Wiki
+My main wiki/project details are in Notion.   
+Here I have the few main details in this wiki for anyone on GtHub to see. Please note this is not the main source, just the public one.  
+My main source for tracking **code** of the project is found under the [projects tab](https://github.com/emilyparkes/kiln-it/projects/1) in this repo. 
+
+Thanks for coming to check it out! 👋
+
