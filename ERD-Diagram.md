@@ -2,18 +2,19 @@
 
 ### Table Details
 ```js
-Table users as U {`
-  `id int [pk, increment] // auto-increment`
-  `username string`
-  `hash binary`
-  `user_type string`
-`}
+Table users as U {
+  id int [pk, increment] // auto-increment
+  username string
+  hash binary
+  user_type string
+}
 ```
 
 ```js
-Table clay {`
-  `id int [pk, increment]`
-  `clay string`
+Table clay {
+  id int [pk, increment]
+  clay string
+  in_use boolean
 `}
 ```
 
@@ -35,6 +36,8 @@ Table shapes {
 Table glazes {
   id int [pk, increment]
   glaze string
+  underglaze boolean
+  in_use boolean
 }
 ```
 
