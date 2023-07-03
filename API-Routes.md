@@ -1,3 +1,11 @@
+## Clay
+
+* [GET `/api/v1/creations`](#get-apiv1creations)
+* [GET `/api/v1/creations/2`](#get-apiv1creations2)
+* [POST `/api/v1/creations/new-creation`](#post-apiv1creationsnew-creation)
+* [PATCH `/api/v1/creations/update-creation/2`](#patch-apiv1creationsupdate-creation2)
+* [DELETE `/api/v1/creations/9`](#delete-apiv1creations9)
+
 ## Creations
 
 * [GET `/api/v1/creations`](#get-apiv1creations)
@@ -6,7 +14,84 @@
 * [PATCH `/api/v1/creations/update-creation/2`](#patch-apiv1creationsupdate-creation2)
 * [DELETE `/api/v1/creations/9`](#delete-apiv1creations9)
 
+## Glazes
 
+* [GET `/api/v1/creations`](#get-apiv1creations)
+* [GET `/api/v1/creations/2`](#get-apiv1creations2)
+* [POST `/api/v1/creations/new-creation`](#post-apiv1creationsnew-creation)
+* [PATCH `/api/v1/creations/update-creation/2`](#patch-apiv1creationsupdate-creation2)
+* [DELETE `/api/v1/creations/9`](#delete-apiv1creations9)
+
+## Shapes
+
+* [GET `/api/v1/creations`](#get-apiv1creations)
+* [GET `/api/v1/creations/2`](#get-apiv1creations2)
+* [POST `/api/v1/creations/new-creation`](#post-apiv1creationsnew-creation)
+* [PATCH `/api/v1/creations/update-creation/2`](#patch-apiv1creationsupdate-creation2)
+* [DELETE `/api/v1/creations/9`](#delete-apiv1creations9)
+
+## Statuses
+
+* [GET `/api/v1/creations`](#get-apiv1creations)
+* [GET `/api/v1/creations/2`](#get-apiv1creations2)
+* [POST `/api/v1/creations/new-creation`](#post-apiv1creationsnew-creation)
+* [PATCH `/api/v1/creations/update-creation/2`](#patch-apiv1creationsupdate-creation2)
+* [DELETE `/api/v1/creations/9`](#delete-apiv1creations9)
+
+
+***
+
+## Clay
+
+### GET /api/v1/clay
+    
+    Returns
+    
+    ```json
+    [
+    {
+    "id": 1,
+    "clay": "White",
+    "in_use": 1
+    },
+    {
+    "id": 2,
+    "clay": "Grey Pebble",
+    "in_use": 1
+    },
+    {
+    "id": 3,
+    "clay": "Primo Red Stoneware",
+    "in_use": 1
+    }
+    ]
+    ```
+    
+### GET /api/v1/clay/:id
+### POST /api/v1/clay
+    
+    Send
+    
+    ```json
+    {
+    "clay": "Blue Pebble"
+    }
+    ```
+    
+    Returns
+    
+    ```json
+    {
+    "id": 6,
+    "clay": "Blue Pebble"
+    }
+    ```
+    
+### PATCH /api/v1/clay
+### DELETE /api/v1/clay/:id
+
+
+## Creations  
 ### GET `/api/v1/creations`
 returns
 ```
