@@ -22,7 +22,7 @@
 
 ### Wiki
 My main wiki/project details are in Notion.   
-Here I have the few main details in this wiki for anyone on GtHub to see. Please note this is not the main source, just the public one.  
+Here I have the few main details in this wiki for anyone on GitHub to see. Please note this is not the main source, just the public one.  
 My main source for tracking **code** of the project is found under the [projects tab](https://github.com/emilyparkes/kiln-it/projects/1) in this repo. 
 
 Thanks for coming to check it out! 👋
