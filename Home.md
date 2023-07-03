@@ -1,6 +1,6 @@
-Welcome to the kiln-it wiki! 🌈
+# Welcome to the Kiln-it wiki! 🌈
 
-**Tech used for this project**   
+### Tech used   
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=github-actions&logoColor=white)
 ![Heroku](https://img.shields.io/badge/Heroku-430098?style=for-the-badge&logo=heroku&logoColor=white)
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
